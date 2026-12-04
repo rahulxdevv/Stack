@@ -1,6 +1,6 @@
 # Tech Stack Tools
 
-A minimal, hand-picked directory of tools for web-focused design engineers.
+A minimal, curated collection of tools for design engineers, developers, and creators.
 Built as a clone of the original [designengineer.tools](https://designengineer.tools), with
 a Writer section featuring [Calmly Writer](https://www.calmlywriter.com/online/),
 [ZenPen](https://zenpen.io/), and [JustWrite](https://www.justwrite.page/).
