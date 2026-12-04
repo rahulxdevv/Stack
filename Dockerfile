@@ -5,7 +5,7 @@ ENV PORT=3000
 
 WORKDIR /app
 
-COPY --chown=node:node package.json server.js index.html styles.css site.js favicon.svg ./
+COPY --chown=node:node package.json server.js index.html styles.css site.js favicon.svg og-image.png ./
 COPY --chown=node:node icons ./icons
 
 USER node

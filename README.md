@@ -34,6 +34,7 @@ static file server.
 - Minimal custom scrollbar that follows the active theme
 - Responsive single-column layout on small screens
 - External tool links open in a new tab with accessible labels
+- 1200 by 630 social preview card with Open Graph and Twitter metadata
 
 ## Deploy on Dokploy
 
@@ -50,7 +51,9 @@ GitHub Actions workflow for continuous integration.
 2. In Dokploy, create an Application and connect that repository.
 3. Set the build type to **Dockerfile**, the Dockerfile path to `Dockerfile`,
    and the container port to `3000`.
-4. Add your domain in Dokploy and deploy.
+4. Add your domain in Dokploy and deploy. The canonical, Open Graph, and
+   Twitter metadata currently use `https://stack.rahulxdevv.com`. Update those
+   URLs if you use a different domain.
 
 Dokploy's GitHub integration can deploy automatically after each push. If you
 prefer to trigger deployments from GitHub Actions, add the Dokploy webhook URL
@@ -67,6 +70,7 @@ are available at `/healthz`.
 - `site.js`: theme selection, dynamic tab title, and favicon fallback
 - `icons/`: local favicons and logos
 - `favicon.svg`: the site icon
+- `og-image.png`: 1200 by 630 social sharing preview
 - `.env.example`: template for the local port setting
 - `server.js`: zero-dependency static server
 - `Dockerfile`, `compose.yaml`: Dokploy deployment
