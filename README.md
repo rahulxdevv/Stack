@@ -34,6 +34,7 @@ static file server.
 - Minimal custom scrollbar that follows the active theme
 - Responsive single-column layout on small screens
 - External tool links open in a new tab with accessible labels
+- Save shortcuts are blocked, and local file copies redirect to the live site
 - 1200 by 630 social preview card with Open Graph and Twitter metadata
 
 ## Deploy on Dokploy

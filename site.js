@@ -1,5 +1,13 @@
 (() => {
   const root = document.documentElement;
+
+  document.addEventListener("keydown", (event) => {
+    const key = typeof event.key === "string" ? event.key.toLowerCase() : "";
+    if (key === "s" && (event.ctrlKey || event.metaKey)) {
+      event.preventDefault();
+    }
+  }, { capture: true });
+
   const themeOptions = [...document.querySelectorAll(".theme-option")];
   const storageKey = "theme";
   const pageTitle = "Tech Stack Tools";
