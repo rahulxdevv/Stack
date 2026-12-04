@@ -3,5 +3,7 @@ node_modules
 .github
 *.log
 .DS_Store
+.env
+.env.*
 README.md
 compose.yaml

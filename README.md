@@ -2,7 +2,8 @@
 
 A minimal, hand-picked directory of tools for web-focused design engineers.
 Built as a clone of the original [designengineer.tools](https://designengineer.tools), with
-a Writer section featuring [Calmly Writer](https://www.calmlywriter.com/online/).
+a Writer section featuring [Calmly Writer](https://www.calmlywriter.com/online/),
+[ZenPen](https://zenpen.io/), and [JustWrite](https://www.justwrite.page/).
 
 ## Run locally
 
@@ -10,15 +11,22 @@ a Writer section featuring [Calmly Writer](https://www.calmlywriter.com/online/)
 npm run dev
 ```
 
-Open <http://localhost:4173>.
+Open <http://localhost:4173>, or the port configured in `.env`.
 
-No build step or dependencies are required. The site is plain HTML and CSS
-plus a small site script. You can also serve the folder with any static file
-server.
+To use another port, copy `.env.example` to `.env` and change `PORT`:
+
+```bash
+PORT=4321
+```
+
+The server loads this file at startup. An existing `PORT` environment variable
+takes precedence. No build step or dependencies are required. The site is plain
+HTML and CSS plus a small site script. You can also serve the folder with any
+static file server.
 
 ## Details
 
-- 157 tools across 25 categories
+- 168 tools across 25 categories
 - Dark, Light, and System themes; the choice persists between visits
 - Theme-aware favicons and logos, with local image assets
 - Several rotating messages in the tab title when the tab is hidden
@@ -59,5 +67,6 @@ are available at `/healthz`.
 - `site.js`: theme selection, dynamic tab title, and favicon fallback
 - `icons/`: local favicons and logos
 - `favicon.svg`: the site icon
+- `.env.example`: template for the local port setting
 - `server.js`: zero-dependency static server
 - `Dockerfile`, `compose.yaml`: Dokploy deployment
